@@ -1,0 +1,21 @@
+name: Kitten TTS
+version: "1.0.0"
+slug: kitten_tts
+description: Local KittenTTS (small ONNX model, CPU) text-to-speech for Assist, over the Wyoming protocol.
+url: https://github.com/rayndell24/ha-kitten-tts
+arch:
+  - amd64
+init: false
+startup: services
+boot: auto
+hassio_api: true
+discovery:
+  - wyoming
+options:
+  model: KittenML/kitten-tts-mini-0.8
+  voice: Luna
+  speed: 1.0
+schema:
+  model: list(KittenML/kitten-tts-mini-0.8|KittenML/kitten-tts-micro-0.8|KittenML/kitten-tts-nano-0.8-int8)
+  voice: list(Bella|Jasper|Luna|Bruno|Rosie|Hugo|Kiki|Leo)
+  speed: float(0.5,2.0)

@@ -1,0 +1,2 @@
+# Installed with --no-deps so the multi-GB PyTorch/ASR extras are skipped.
+kittenml==0.9.9

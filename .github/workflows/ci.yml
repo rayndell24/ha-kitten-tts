@@ -1,0 +1,27 @@
+name: Check
+
+# Runs on every pull request (including Dependabot's) so you can see that an
+# update still builds and speaks before you merge it.
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  lint:
+    name: Lint app config
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: frenck/action-addon-linter@v2
+        with:
+          path: ./kitten_tts
+
+  build:
+    name: Build and speak a test sentence
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build --build-arg BUILD_VERSION=ci -t kitten-tts:test kitten_tts
+      - name: Self test
+        run: docker run --rm kitten-tts:test python3 /server.py --selftest
