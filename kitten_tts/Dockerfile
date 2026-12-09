@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ARG BUILD_VERSION=dev
 ENV PIP_NO_CACHE_DIR=1 \
