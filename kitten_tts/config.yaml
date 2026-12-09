@@ -1,5 +1,5 @@
 name: Kitten TTS
-version: "1.0.0"
+version: "1.0.1"
 slug: kitten_tts
 description: Local KittenTTS (small ONNX model, CPU) text-to-speech for Assist, over the Wyoming protocol.
 url: https://github.com/rayndell24/ha-kitten-tts
