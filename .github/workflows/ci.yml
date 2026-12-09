@@ -11,7 +11,7 @@ jobs:
     name: Lint app config
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: frenck/action-addon-linter@v2
         with:
           path: ./kitten_tts
@@ -20,7 +20,7 @@ jobs:
     name: Build and speak a test sentence
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Build image
         run: docker build --build-arg BUILD_VERSION=ci -t kitten-tts:test kitten_tts
       - name: Self test
