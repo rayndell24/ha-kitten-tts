@@ -3,6 +3,12 @@
 A Home Assistant app that runs [KittenTTS](https://github.com/KittenML/KittenTTS) on your Home Assistant
 box (CPU only) and gives Home Assistant a local, English text-to-speech voice over the Wyoming protocol.
 
+> [!NOTE]
+> **Disclaimer:** This app was built entirely by [Claude Code](https://claude.com/claude-code), Anthropic's
+> AI coding assistant, and is maintained for my own personal use. It is not affiliated with or endorsed
+> by KittenML, Home Assistant or Anthropic. It is shared as-is, with no warranty or support; use it at
+> your own risk.
+
 ## Install
 
 1. In Home Assistant, go to **Settings → Apps → App store**, open the **⋮** menu, choose **Repositories**,
